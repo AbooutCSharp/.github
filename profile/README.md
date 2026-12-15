@@ -6,7 +6,7 @@
 
 ## 应用架构
 
-[DotNetGuide](https://github.com/AbooutCSharp/DotNetGuide) · [CleanArchitecture](https://github.com/AbooutCSharp/CleanArchitecture) · [modular-monolith-with-ddd](https://github.com/AbooutCSharp/modular-monolith-with-ddd) · [Admin.NET](https://github.com/AbooutCSharp/Admin.NET)
+[DotNetGuide](https://github.com/AbooutCSharp/DotNetGuide) · [CleanArchitecture](https://github.com/AbooutCSharp/CleanArchitecture) · [modular-monolith-with-ddd](https://github.com/AbooutCSharp/modular-monolith-with-ddd) · [Admin.NET](https://github.com/AbooutCSharp/Admin.NET) · [Game-Challenge/awesome-dotnet-core](https://github.com/Game-Challenge/awesome-dotnet-core) · [Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp](https://github.com/Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp)
 
 ## 练习算法
 
@@ -18,15 +18,15 @@
 
 ## 分析和生成代码
 
-[ConcurrencyAnalyzers](https://github.com/AbooutCSharp/ConcurrencyAnalyzers) · [ErrorProne.NET](https://github.com/AbooutCSharp/ErrorProne.NET) · [SourceGeneratorTemplate](https://github.com/AbooutCSharp/SourceGeneratorTemplate) · [cecil](https://github.com/AbooutCSharp/cecil) · [dnlib](https://github.com/AbooutCSharp/dnlib) · [Game-Challenge/Meziantou.Analyzer](https://github.com/Game-Challenge/Meziantou.Analyzer) · [Game-Challenge/CSharpRepl](https://github.com/Game-Challenge/CSharpRepl)
+[ConcurrencyAnalyzers](https://github.com/AbooutCSharp/ConcurrencyAnalyzers) · [ErrorProne.NET](https://github.com/AbooutCSharp/ErrorProne.NET) · [SourceGeneratorTemplate](https://github.com/AbooutCSharp/SourceGeneratorTemplate) · [cecil](https://github.com/AbooutCSharp/cecil) · [dnlib](https://github.com/AbooutCSharp/dnlib) · [Game-Challenge/Meziantou.Analyzer](https://github.com/Game-Challenge/Meziantou.Analyzer) · [Game-Challenge/CSharpRepl](https://github.com/Game-Challenge/CSharpRepl) · [Game-Challenge/ILMerge（上游已归档）](https://github.com/Game-Challenge/ILMerge)
 
 ## 界面与数据处理
 
-[Avalonia](https://github.com/AbooutCSharp/Avalonia) · [QuestPDF](https://github.com/AbooutCSharp/QuestPDF) · [protobuf-net](https://github.com/AbooutCSharp/protobuf-net) · [MailKit](https://github.com/AbooutCSharp/MailKit) · [Game-Challenge/ExcelDataReader](https://github.com/Game-Challenge/ExcelDataReader) · [Game-Challenge/NAudio](https://github.com/Game-Challenge/NAudio)
+[Avalonia](https://github.com/AbooutCSharp/Avalonia) · [QuestPDF](https://github.com/AbooutCSharp/QuestPDF) · [protobuf-net](https://github.com/AbooutCSharp/protobuf-net) · [MailKit](https://github.com/AbooutCSharp/MailKit) · [Game-Challenge/ExcelDataReader](https://github.com/Game-Challenge/ExcelDataReader) · [Game-Challenge/NAudio](https://github.com/Game-Challenge/NAudio) · [Game-Challenge/NAudio.WaveFormRenderer（依赖 NAudio 2.0.1）](https://github.com/Game-Challenge/NAudio.WaveFormRenderer) · [fucktodo/Xamarin.Forms.Skeleton](https://github.com/fucktodo/Xamarin.Forms.Skeleton)
 
 ## 游戏框架与配套示例
 
-[MonoGame](https://github.com/AbooutCSharp/MonoGame) · [AboutGame/MonoGame-Samples](https://github.com/AboutGame/MonoGame-Samples) · [FNA](https://github.com/AbooutCSharp/FNA) · [Raylib-cs](https://github.com/AbooutCSharp/Raylib-cs) · [opentk](https://github.com/AbooutCSharp/opentk) · [ecslite](https://github.com/AbooutCSharp/ecslite) · [ecslite-extendedsystems](https://github.com/AbooutCSharp/ecslite-extendedsystems)
+[MonoGame](https://github.com/AbooutCSharp/MonoGame) · [AboutGame/MonoGame-Samples](https://github.com/AboutGame/MonoGame-Samples) · [AboutGame/MonoGameUtilityClasses](https://github.com/AboutGame/MonoGameUtilityClasses) · [FNA](https://github.com/AbooutCSharp/FNA) · [Raylib-cs](https://github.com/AbooutCSharp/Raylib-cs) · [opentk](https://github.com/AbooutCSharp/opentk) · [ecslite](https://github.com/AbooutCSharp/ecslite) · [ecslite-extendedsystems](https://github.com/AbooutCSharp/ecslite-extendedsystems)
 
 ## 物理计算
 
@@ -34,7 +34,7 @@
 
 ## 网络与运行时集成
 
-[LLamaSharp](https://github.com/AbooutCSharp/LLamaSharp) · [csharp-kcp](https://github.com/AbooutCSharp/csharp-kcp) · [KCP](https://github.com/AbooutCSharp/KCP) · [icerpc-csharp](https://github.com/AbooutCSharp/icerpc-csharp) · [AboutLua/Lua-CSharp](https://github.com/AboutLua/Lua-CSharp) · [AboutServer/queen（.NET 服务端）](https://github.com/AboutServer/queen)
+[LLamaSharp](https://github.com/AbooutCSharp/LLamaSharp) · [csharp-kcp](https://github.com/AbooutCSharp/csharp-kcp) · [KCP](https://github.com/AbooutCSharp/KCP) · [icerpc-csharp](https://github.com/AbooutCSharp/icerpc-csharp) · [AboutLua/Lua-CSharp](https://github.com/AboutLua/Lua-CSharp) · [AboutServer/queen（.NET 服务端）](https://github.com/AboutServer/queen) · [Game-Challenge/confluent-kafka-dotnet](https://github.com/Game-Challenge/confluent-kafka-dotnet)
 
 ## 相关方向
 
