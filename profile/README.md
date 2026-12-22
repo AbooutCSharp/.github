@@ -22,7 +22,7 @@
 
 ## 界面与数据处理
 
-[Avalonia](https://github.com/AbooutCSharp/Avalonia) · [QuestPDF](https://github.com/AbooutCSharp/QuestPDF) · [protobuf-net](https://github.com/AbooutCSharp/protobuf-net) · [MailKit](https://github.com/AbooutCSharp/MailKit) · [ExcelDataReader](https://github.com/AbooutCSharp/ExcelDataReader) · [NAudio](https://github.com/AbooutCSharp/NAudio) · [AbooutCSharp/NAudio.WaveFormRenderer（依赖 NAudio 2.0.1）](https://github.com/AbooutCSharp/NAudio.WaveFormRenderer) · [fucktodo/Xamarin.Forms.Skeleton](https://github.com/fucktodo/Xamarin.Forms.Skeleton)
+[Avalonia](https://github.com/AbooutCSharp/Avalonia) · [QuestPDF](https://github.com/AbooutCSharp/QuestPDF) · [protobuf-net](https://github.com/AbooutCSharp/protobuf-net) · [AboutNetworking/MailKit](https://github.com/AboutNetworking/MailKit) · [ExcelDataReader](https://github.com/AbooutCSharp/ExcelDataReader) · [NAudio](https://github.com/AbooutCSharp/NAudio) · [AbooutCSharp/NAudio.WaveFormRenderer（依赖 NAudio 2.0.1）](https://github.com/AbooutCSharp/NAudio.WaveFormRenderer) · [fucktodo/Xamarin.Forms.Skeleton](https://github.com/fucktodo/Xamarin.Forms.Skeleton)
 
 ## 游戏框架与配套示例
 
@@ -34,9 +34,9 @@
 
 ## 网络与运行时集成
 
-[Nethostfire](https://github.com/AbooutCSharp/Nethostfire) 提供 UDP 客户端与服务端通信接口，支持 Unity 集成。
+[AboutNetworking/Nethostfire](https://github.com/AboutNetworking/Nethostfire) 提供 UDP 客户端与服务端通信接口，支持 Unity 集成。
 
-[LLamaSharp](https://github.com/AbooutCSharp/LLamaSharp) · [csharp-kcp](https://github.com/AbooutCSharp/csharp-kcp) · [KCP](https://github.com/AbooutCSharp/KCP) · [icerpc-csharp](https://github.com/AbooutCSharp/icerpc-csharp) · [AboutLua/Lua-CSharp](https://github.com/AboutLua/Lua-CSharp) · [AboutServer/queen（.NET 服务端）](https://github.com/AboutServer/queen) · [Game-Challenge/confluent-kafka-dotnet](https://github.com/Game-Challenge/confluent-kafka-dotnet)
+[LLamaSharp](https://github.com/AbooutCSharp/LLamaSharp) · [AboutNetworking/csharp-kcp](https://github.com/AboutNetworking/csharp-kcp) · [AboutNetworking/kcp-csharp](https://github.com/AboutNetworking/kcp-csharp) · [AboutNetworking/icerpc-csharp](https://github.com/AboutNetworking/icerpc-csharp) · [AboutLua/Lua-CSharp](https://github.com/AboutLua/Lua-CSharp) · [AboutServer/queen（.NET 服务端）](https://github.com/AboutServer/queen) · [Game-Challenge/confluent-kafka-dotnet](https://github.com/Game-Challenge/confluent-kafka-dotnet)
 
 ## 相关方向
 
@@ -49,3 +49,7 @@
 ## 相关专题
 
 [Unity 总目录与通用组件](https://github.com/AboutUnity) · [游戏开发实验与跨领域示例](https://github.com/Game-Challenge) · [游戏引擎与配套工程](https://github.com/AboutGameEngine)
+
+## 网络通信专题
+
+[通用网络协议与通信框架](https://github.com/AboutNetworking) · [dotnet-rest-client](https://github.com/AboutNetworking/dotnet-rest-client) · [RtspClientSharp](https://github.com/AboutNetworking/RtspClientSharp) · [PleaseResync](https://github.com/AboutNetworking/PleaseResync)
