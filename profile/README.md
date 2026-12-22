@@ -36,7 +36,7 @@
 
 [AboutNetworking/Nethostfire](https://github.com/AboutNetworking/Nethostfire) 提供 UDP 客户端与服务端通信接口，支持 Unity 集成。
 
-[LLamaSharp](https://github.com/AbooutCSharp/LLamaSharp) · [AboutNetworking/csharp-kcp](https://github.com/AboutNetworking/csharp-kcp) · [AboutNetworking/kcp-csharp](https://github.com/AboutNetworking/kcp-csharp) · [AboutNetworking/icerpc-csharp](https://github.com/AboutNetworking/icerpc-csharp) · [AboutLua/Lua-CSharp](https://github.com/AboutLua/Lua-CSharp) · [AboutServer/queen（.NET 服务端）](https://github.com/AboutServer/queen) · [Game-Challenge/confluent-kafka-dotnet](https://github.com/Game-Challenge/confluent-kafka-dotnet)
+[LLamaSharp](https://github.com/AbooutCSharp/LLamaSharp) · [AboutNetworking/csharp-kcp](https://github.com/AboutNetworking/csharp-kcp) · [AboutNetworking/kcp-csharp](https://github.com/AboutNetworking/kcp-csharp) · [AboutNetworking/icerpc-csharp](https://github.com/AboutNetworking/icerpc-csharp) · [AboutLua/Lua-CSharp](https://github.com/AboutLua/Lua-CSharp) · [AboutServer/queen（.NET 服务端）](https://github.com/AboutServer/queen) · [AboutNetworking/confluent-kafka-dotnet](https://github.com/AboutNetworking/confluent-kafka-dotnet)
 
 ## 相关方向
 
@@ -44,12 +44,14 @@
 
 ## 相关项目
 
-[AboutUnityConcurrency/UniRx](https://github.com/AboutUnityConcurrency/UniRx) · [Game-Challenge/confluent-kafka-dotnet](https://github.com/Game-Challenge/confluent-kafka-dotnet) · [Game-Challenge/mono](https://github.com/Game-Challenge/mono) · [Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp](https://github.com/Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp)
+[AboutUnityConcurrency/UniRx](https://github.com/AboutUnityConcurrency/UniRx) · [AboutNetworking/confluent-kafka-dotnet](https://github.com/AboutNetworking/confluent-kafka-dotnet) · [Game-Challenge/mono](https://github.com/Game-Challenge/mono) · [Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp](https://github.com/Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp)
 
 ## 相关专题
 
 [Unity 总目录与通用组件](https://github.com/AboutUnity) · [游戏开发实验与跨领域示例](https://github.com/Game-Challenge) · [游戏引擎与配套工程](https://github.com/AboutGameEngine)
 
 ## 网络通信专题
+
+[AboutNetworking/NewLife.Net](https://github.com/AboutNetworking/NewLife.Net)　.NET 网络通信框架。
 
 [通用网络协议与通信框架](https://github.com/AboutNetworking) · [dotnet-rest-client](https://github.com/AboutNetworking/dotnet-rest-client) · [RtspClientSharp](https://github.com/AboutNetworking/RtspClientSharp) · [PleaseResync](https://github.com/AboutNetworking/PleaseResync)
