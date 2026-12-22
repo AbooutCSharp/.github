@@ -18,11 +18,11 @@
 
 ## 分析和生成代码
 
-[ConcurrencyAnalyzers](https://github.com/AbooutCSharp/ConcurrencyAnalyzers) · [ErrorProne.NET](https://github.com/AbooutCSharp/ErrorProne.NET) · [SourceGeneratorTemplate](https://github.com/AbooutCSharp/SourceGeneratorTemplate) · [cecil](https://github.com/AbooutCSharp/cecil) · [dnlib](https://github.com/AbooutCSharp/dnlib) · [Meziantou.Analyzer](https://github.com/AbooutCSharp/Meziantou.Analyzer) · [CSharpRepl](https://github.com/AbooutCSharp/CSharpRepl) · [Game-Challenge/ILMerge（上游已归档）](https://github.com/AbooutCSharp/ILMerge)
+[ConcurrencyAnalyzers](https://github.com/AbooutCSharp/ConcurrencyAnalyzers) · [ErrorProne.NET](https://github.com/AbooutCSharp/ErrorProne.NET) · [SourceGeneratorTemplate](https://github.com/AbooutCSharp/SourceGeneratorTemplate) · [cecil](https://github.com/AbooutCSharp/cecil) · [dnlib](https://github.com/AbooutCSharp/dnlib) · [Meziantou.Analyzer](https://github.com/AbooutCSharp/Meziantou.Analyzer) · [CSharpRepl](https://github.com/AbooutCSharp/CSharpRepl) · [AbooutCSharp/ILMerge（上游已归档）](https://github.com/AbooutCSharp/ILMerge)
 
 ## 界面与数据处理
 
-[Avalonia](https://github.com/AbooutCSharp/Avalonia) · [QuestPDF](https://github.com/AbooutCSharp/QuestPDF) · [protobuf-net](https://github.com/AbooutCSharp/protobuf-net) · [MailKit](https://github.com/AbooutCSharp/MailKit) · [ExcelDataReader](https://github.com/AbooutCSharp/ExcelDataReader) · [NAudio](https://github.com/AbooutCSharp/NAudio) · [Game-Challenge/NAudio.WaveFormRenderer（依赖 NAudio 2.0.1）](https://github.com/AbooutCSharp/NAudio.WaveFormRenderer) · [fucktodo/Xamarin.Forms.Skeleton](https://github.com/fucktodo/Xamarin.Forms.Skeleton)
+[Avalonia](https://github.com/AbooutCSharp/Avalonia) · [QuestPDF](https://github.com/AbooutCSharp/QuestPDF) · [protobuf-net](https://github.com/AbooutCSharp/protobuf-net) · [MailKit](https://github.com/AbooutCSharp/MailKit) · [ExcelDataReader](https://github.com/AbooutCSharp/ExcelDataReader) · [NAudio](https://github.com/AbooutCSharp/NAudio) · [AbooutCSharp/NAudio.WaveFormRenderer（依赖 NAudio 2.0.1）](https://github.com/AbooutCSharp/NAudio.WaveFormRenderer) · [fucktodo/Xamarin.Forms.Skeleton](https://github.com/fucktodo/Xamarin.Forms.Skeleton)
 
 ## 游戏框架与配套示例
 
