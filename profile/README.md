@@ -40,7 +40,7 @@
 
 ## 相关方向
 
-[游戏引擎与跨引擎开发](https://github.com/AboutGame) · [游戏服务端与网络](https://github.com/AboutServer) · [Lua 脚本与游戏集成](https://github.com/AboutLua)
+[游戏引擎与跨引擎开发](https://github.com/AboutGame) · [服务端框架与后端组件](https://github.com/AboutServer) · [Lua 脚本与游戏集成](https://github.com/AboutLua)
 
 ## 相关项目
 
@@ -48,7 +48,7 @@
 
 ## 相关专题
 
-[Unity 总目录与通用组件](https://github.com/AboutUnity) · [游戏开发实验与跨领域示例](https://github.com/Game-Challenge) · [游戏引擎与配套工程](https://github.com/AboutGameEngine)
+[Unity 总目录与通用组件](https://github.com/AboutUnity) · [游戏开发实验室](https://github.com/Game-Challenge) · [游戏引擎与配套工程](https://github.com/AboutGameEngine)
 
 ## 网络通信专题
 
