@@ -30,7 +30,7 @@
 
 ## 物理计算
 
-[Box2DSharp](https://github.com/AbooutCSharp/Box2DSharp) · [bepuphysics1](https://github.com/AbooutCSharp/bepuphysics1) · [jitterphysics](https://github.com/AbooutCSharp/jitterphysics) · [AboutGamePhysics/bepuphysics2](https://github.com/AboutGamePhysics/bepuphysics2)
+[Box2DSharp](https://github.com/AboutGamePhysics/Box2DSharp) · [bepuphysics1](https://github.com/AbooutCSharp/bepuphysics1) · [jitterphysics](https://github.com/AbooutCSharp/jitterphysics) · [AboutGamePhysics/bepuphysics2](https://github.com/AboutGamePhysics/bepuphysics2)
 
 ## 网络与运行时集成
 
@@ -47,6 +47,9 @@
 [AboutUnityConcurrency/UniRx](https://github.com/AboutUnityConcurrency/UniRx) · [AboutNetworking/confluent-kafka-dotnet](https://github.com/AboutNetworking/confluent-kafka-dotnet) · [Game-Challenge/mono](https://github.com/Game-Challenge/mono) · [Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp](https://github.com/Long-breath-to-cover-my-tears/DesignPattern.Samples.CSharp)
 
 ## .NET 组件与语言示例
+
+- [Warcraft.NET](https://github.com/AbooutCSharp/Warcraft.NET) 用于解析游戏资源，[event-hook](https://github.com/AbooutCSharp/event-hook) 用于监听 Windows 键鼠事件。
+
 
 - [stateless](https://github.com/AbooutCSharp/stateless) 适用于 .NET 的状态机库，默认分支为 main。
 
