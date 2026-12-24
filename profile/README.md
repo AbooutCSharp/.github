@@ -30,6 +30,8 @@
 
 ## 物理计算
 
+- [QuadTrees](https://github.com/AbooutCSharp/QuadTrees) 用四叉树查询点和矩形，另见 [genaray 结构体支持版](https://github.com/AbooutCSharp/QuadTrees/tree/variants/genaray-struct)。
+
 [Box2DSharp](https://github.com/AboutGamePhysics/Box2DSharp) · [bepuphysics1](https://github.com/AbooutCSharp/bepuphysics1) · [jitterphysics](https://github.com/AbooutCSharp/jitterphysics) · [AboutGamePhysics/bepuphysics2](https://github.com/AboutGamePhysics/bepuphysics2)
 
 ## 网络与运行时集成
