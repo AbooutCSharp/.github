@@ -48,6 +48,8 @@
 
 ## .NET 组件与语言示例
 
+- [stateless](https://github.com/AbooutCSharp/stateless) 适用于 .NET 的状态机库，默认分支为 main。
+
 - [FString](https://github.com/AbooutCSharp/FString) · 字符串处理
 - [NativeAOT-AndroidHelloJniLib](https://github.com/AbooutCSharp/NativeAOT-AndroidHelloJniLib) · NativeAOT 与 JNI 示例
 - [RefSemantics](https://github.com/AbooutCSharp/RefSemantics) · 引用语义示例
