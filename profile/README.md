@@ -48,6 +48,9 @@
 
 ## .NET 组件与语言示例
 
+- [RVO2-CS](https://github.com/AbooutCSharp/RVO2-CS) 用于多智能体避碰，旧版见 archive/game-challenge-main 分支。
+
+
 - [Warcraft.NET](https://github.com/AbooutCSharp/Warcraft.NET) 用于解析游戏资源，[event-hook](https://github.com/AbooutCSharp/event-hook) 用于监听 Windows 键鼠事件。
 
 
