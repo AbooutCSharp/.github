@@ -18,7 +18,7 @@
 
 ## 分析和生成代码
 
-[CSharpHotUpdate（C# 热更新与调试）](https://github.com/AbooutCSharp/https---github.com-fcscript-public)
+[CSharpHotUpdate（C# 热更新与调试）](https://github.com/AbooutCSharp/CSharpHotUpdate)
 
 [ConcurrencyAnalyzers](https://github.com/AbooutCSharp/ConcurrencyAnalyzers) · [ErrorProne.NET](https://github.com/AbooutCSharp/ErrorProne.NET) · [SourceGeneratorTemplate](https://github.com/AbooutCSharp/SourceGeneratorTemplate) · [cecil](https://github.com/AbooutCSharp/cecil) · [dnlib](https://github.com/AbooutCSharp/dnlib) · [Meziantou.Analyzer](https://github.com/AbooutCSharp/Meziantou.Analyzer) · [CSharpRepl](https://github.com/AbooutCSharp/CSharpRepl) · [AbooutCSharp/ILMerge（上游已归档）](https://github.com/AbooutCSharp/ILMerge)
 
